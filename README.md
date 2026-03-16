@@ -1,7 +1,7 @@
 # Hey, I'm Rayyan 👋
 
 I'm a self-taught DevOps & Cloud engineer based in Bangalore, building production-grade
-infrastructure on AWS while most people my age are still doing tutorials.
+infrastructure on AWS.
 
 ## What I'm working with
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
@@ -10,6 +10,8 @@ infrastructure on AWS while most people my age are still doing tutorials.
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
 
 ## What I'm building
 -  **ClipShare** — Zero-knowledge, E2EE serverless clipboard on AWS. AES-GCM, no plaintext ever hits the server.
