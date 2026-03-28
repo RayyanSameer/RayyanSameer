@@ -20,6 +20,7 @@ infrastructure on AWS.
 
 ## Current focus
 60-day build sprint: Python (12–4PM) · DevOps (6–10PM) · Shipping weekly.
+[![SadServers Level](https://img.shields.io/badge/SadServers-Beginner-00838F?style=flat-square&labelColor=FFC400&logo=docker&logoColor=1A237E&logoSize=auto)](https://sadservers.com/accounts/dashboard)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/rayyan-s-sameer)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/RayyanSameer)
