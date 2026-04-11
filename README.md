@@ -16,10 +16,11 @@ infrastructure on AWS.
 ## What I'm building
 -  **ClipShare** — Zero-knowledge, E2EE serverless clipboard on AWS. AES-GCM, no plaintext ever hits the server.
 -  **CloudFinOps Optimizer** — Python/Boto3 tool that audits AWS accounts for idle and orphaned resources.
--  **Next:** Streamify — Spotify-like streaming app on ECS Fargate with blue/green deployment and full observability.
+-  **Next:** E2E Serverless Ecommerce platform with CICD with Github Actions 
 
 ## Current focus
 60-day build sprint: Python (12–4PM) · DevOps (6–10PM) · Shipping weekly.
+Daily Bash Scripting and Shell Scripting Drills based on real problems in production 
 
 
 [![SadServers Level](https://img.shields.io/badge/SadServers-Beginner-00838F?style=flat-square&labelColor=FFC400&logo=docker&logoColor=1A237E&logoSize=auto)](https://sadservers.com/accounts/dashboard)
